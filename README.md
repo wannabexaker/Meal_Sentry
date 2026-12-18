@@ -1,5 +1,7 @@
 # MealSentry 🥩🤖
 
+> **Archived.** MealSentry was the first version of the idea. It was later rebuilt from scratch as a mobile app, **Fit Sentry**, where it was completed. This repository is kept read-only for reference.
+
 > A single-user Telegram bot that acts as a blunt, no-excuses fitness coach. It tracks your
 > nutrition, gym, sleep, steps and shopping, then escalates reminders (in Greek) until you hit
 > your targets. Self-host it on a Raspberry Pi — or any always-on machine — and it will message
